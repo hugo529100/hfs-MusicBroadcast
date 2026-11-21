@@ -1,5 +1,5 @@
 // plugin.js - Music Broadcast System (Local Path Edition)
-exports.version = '2.00'
+exports.version = '2.1'
 exports.description = 'Music Broadcast System - Stream music from local folder'
 exports.repo = 'Hug3O/MusicBroadcast'
 exports.apiRequired = 8.87
