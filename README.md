@@ -1,3 +1,10 @@
+
+<img width="1080" height="2400" alt="646878986-d9fbb73a-6897-4e5b-b9c0-9be36a983a9d" src="https://github.com/user-attachments/assets/68733845-137e-4b4e-ac5d-ca09b571b672" />
+
+
+
+
+
 # MusicBroadcast DLNA / Cast Guide
 
 MusicBroadcast normally broadcasts a looping local playlist to every HFS page that is set to **ONLINE**. In addition, it can expose HFS as a **DLNA/UPnP audio renderer** so LAN control points such as QQ Music (QPlay), NetEase Cloud Music, Kugou and other DLNA senders can discover it and cast audio to it.
