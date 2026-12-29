@@ -1,0 +1,7 @@
+﻿@sonn-audio/node-upnp
+Source: https://github.com/sonn-audio/node-upnp
+Version: 0.4.2
+License: MIT
+
+Vendored into MusicBroadcast for DLNA/UPnP MediaRenderer support.
+See README.md and package.json in this directory for details.
